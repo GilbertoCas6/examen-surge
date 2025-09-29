@@ -2,10 +2,102 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Examen Parcial</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Power - Tu Gimnasio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #1e1e2f, #2c3e50);
+      color: #fff;
+    }
+    header {
+      background: #e74c3c;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    nav {
+      background: #c0392b;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #f39c12;
+    }
+    .card {
+      background: #34495e;
+      display: inline-block;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #f1c40f;
+    }
+    footer {
+      background: #2c3e50;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      font-size: 0.9em;
+      color: #bdc3c7;
+    }
+  </style>
 </head>
 <body>
-  <h1>Hola, este es mi despliegue con Surge.sh y GitHub Actions</h1>
+  <header>
+    <h1>Gym Power</h1>
+    <p>¡Transforma tu cuerpo, transforma tu vida!</p>
+  </header>
+
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Planes</a>
+    <a href="#">Entrenadores</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <section>
+    <h2>Servicios que ofrecemos</h2>
+    <div class="card">
+      <h3>Pesas</h3>
+      <p>Entrena fuerza y volumen con nuestras máquinas modernas.</p>
+    </div>
+    <div class="card">
+      <h3>Cardio</h3>
+      <p>Área equipada con caminadoras, bicicletas y más.</p>
+    </div>
+    <div class="card">
+      <h3>Clases Grupales</h3>
+      <p>Spinning, yoga, zumba y entrenamientos HIIT.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Gym Power - Todos los derechos reservados</p>
+  </footer>
 </body>
 </html>
-
